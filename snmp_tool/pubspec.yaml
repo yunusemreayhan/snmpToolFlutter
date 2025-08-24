@@ -1,0 +1,72 @@
+name: snmp_tool
+description: "A comprehensive SNMP tool for network device management and monitoring."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & State Management
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.5.1
+  go_router: ^14.2.7
+  
+  # Network & SNMP
+  dart_snmp: ^3.0.1
+  network_info_plus: ^5.0.3
+  network_discovery: ^1.0.0
+  
+  # Data & Storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.4
+  
+  # Utilities
+  equatable: ^2.0.5
+  dartz: ^0.10.1
+  logger: ^2.4.0
+  intl: ^0.19.0
+  uuid: ^4.5.0
+  
+  # UI Enhancements
+  animated_text_kit: ^4.2.2
+  flutter_animate: ^4.5.0
+  gap: ^3.0.1
+  
+  # File Operations
+  file_picker: ^8.1.2
+  csv: ^6.0.0
+  
+  # Charts & Visualization
+  fl_chart: ^0.69.0
+  
+  # Platform Integration
+  window_manager: ^0.4.2
+  desktop_window: ^0.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.13
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/mibs/
+    
+  fonts:
+    - family: JetBrainsMono
+      fonts:
+        - asset: assets/fonts/JetBrainsMono-Regular.ttf
+        - asset: assets/fonts/JetBrainsMono-Bold.ttf
+          weight: 700
